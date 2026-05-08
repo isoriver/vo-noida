@@ -12,13 +12,13 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <span className="text-2xl">🏢</span>
-            <span className="font-bold text-gray-900 text-lg">virtualofficebangalore</span>
+            <span className="font-bold text-gray-900 text-lg">virtualofficenoida</span>
           </Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-6">
-            <a href="mailto:contact@virtualofficebangalore.in" className="text-sm text-gray-600 hover:text-primary flex items-center gap-1">
-              ✉️ contact@virtualofficebangalore.in
+            <a href="mailto:contact@virtualofficenoida.in" className="text-sm text-gray-600 hover:text-primary flex items-center gap-1">
+              ✉️ contact@virtualofficenoida.in
             </a>
             <Link href="/reviews" className="text-sm text-gray-700 hover:text-primary font-medium">Reviews</Link>
             <Link href="/pricing" className="text-sm text-gray-700 hover:text-primary font-medium">Pricing</Link>

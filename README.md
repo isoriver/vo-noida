@@ -1,6 +1,6 @@
-# Virtual Office Bangalore — Next.js Website
+# Virtual Office Noida — Next.js Website
 
-A 4-page SEO-optimized Next.js website for a virtual office business in Bangalore.
+A 4-page SEO-optimized Next.js website for a virtual office business in Noida with mobile-first design and conversion optimization.
 
 ## Pages
 
@@ -8,6 +8,14 @@ A 4-page SEO-optimized Next.js website for a virtual office business in Bangalor
 - `/pricing` — Plans & Pricing (Office cards + Services + Pricing table)
 - `/reviews` — Client Reviews
 - `/contact` — Contact & Enquiry Form
+
+## Features
+
+- ✅ **Mobile Sticky CTA Bar** — WhatsApp + Get Quote buttons on mobile/tablet
+- ✅ **Clickable Office Cards** — Entire cards trigger lead forms
+- ✅ **Responsive Design** — Mobile-first with desktop optimizations
+- ✅ **SEO Optimized** — Meta tags, schema markup, sitemap
+- ✅ **Conversion Focused** — Multiple CTA placements and smooth UX
 
 ## Tech Stack
 

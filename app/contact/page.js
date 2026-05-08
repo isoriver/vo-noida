@@ -4,28 +4,28 @@ import LeadForm from '@/components/LeadForm'
 import ModalTriggerButton from '@/components/ModalTriggerButton'
 
 export const metadata = {
-  title: 'Contact Virtual Office Bangalore | Call 8882735038',
-  description: 'Contact Virtual Office Bangalore for GST registration, company registration & business address. Call 8882735038 or email contact@virtualofficebangalore.in.',
-  alternates: { canonical: 'https://virtualofficebangalore.in/contact' },
+  title: 'Contact Virtual Office Noida | Call 8882735038',
+  description: 'Contact Virtual Office Noida for GST registration, company registration & business address. Call 8882735038 or email contact@virtualofficenoida.in.',
+  alternates: { canonical: 'https://virtualofficenoida.in/contact' },
   openGraph: {
-    title: 'Contact Virtual Office Bangalore | Call 8882735038',
-    description: 'Get in touch with our team for the best virtual office deals in Bangalore. Available Mon–Sat, 9AM–6PM.',
-    url: 'https://virtualofficebangalore.in/contact',
-    images: [{ url: 'https://virtualofficebangalore.in/opengraph-image', width: 1200, height: 630 }],
+    title: 'Contact Virtual Office Noida | Call 8882735038',
+    description: 'Get in touch with our team for the best virtual office deals in Noida. Available Mon–Sat, 9AM–6PM.',
+    url: 'https://virtualofficenoida.in/contact',
+    images: [{ url: 'https://virtualofficenoida.in/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Virtual Office Bangalore | Call 8882735038',
-    description: 'Get in touch for the best virtual office deals in Bangalore.',
-    images: ['https://virtualofficebangalore.in/opengraph-image'],
+    title: 'Contact Virtual Office Noida | Call 8882735038',
+    description: 'Get in touch for the best virtual office deals in Noida.',
+    images: ['https://virtualofficenoida.in/opengraph-image'],
   },
 }
 
 const locations = [
-  { area: 'HSR Layout', address: 'HSR Layout, Bengaluru, Karnataka 560102', price: '₹625/month' },
-  { area: 'Indiranagar', address: 'Indiranagar, Bengaluru, Karnataka 560038', price: '₹625/month' },
-  { area: 'Koramangala', address: 'Koramangala, Bengaluru, Karnataka 560034', price: '₹1000/month' },
-  { area: 'Whitefield', address: 'Whitefield, Bengaluru, Karnataka 560066', price: '₹1500/month' },
+  { area: 'Sector 62', address: 'Sector 62, Noida, Uttar Pradesh 201301', price: '₹625/month' },
+  { area: 'Sector 63', address: 'Sector 63, Noida, Uttar Pradesh 201301', price: '₹625/month' },
+  { area: 'Sector 18', address: 'Sector 18, Noida, Uttar Pradesh 201301', price: '₹1000/month' },
+  { area: 'Noida Extension', address: 'Noida Extension, Noida, Uttar Pradesh 201305', price: '₹1500/month' },
 ]
 
 export default function ContactPage() {
@@ -36,7 +36,7 @@ export default function ContactPage() {
       {/* Header */}
       <section className="bg-gray-50 py-12 px-4 text-center border-b border-gray-100">
         <h1 className="text-4xl font-bold text-gray-900 mb-3">Get in Touch</h1>
-        <p className="text-gray-600 max-w-md mx-auto">Our team is ready to help you find the perfect virtual office solution in Bangalore.</p>
+        <p className="text-gray-600 max-w-md mx-auto">Our team is ready to help you find the perfect virtual office solution in Noida.</p>
       </section>
 
       <section className="py-14 px-4">
@@ -57,8 +57,8 @@ export default function ContactPage() {
                 <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center text-xl flex-shrink-0">✉️</div>
                 <div>
                   <p className="text-xs text-gray-500 font-medium uppercase tracking-wide mb-0.5">Email</p>
-                  <a href="mailto:contact@virtualofficebangalore.in" className="text-gray-800 hover:text-primary font-medium">
-                    contact@virtualofficebangalore.in
+                  <a href="mailto:contact@virtualofficenoida.in" className="text-gray-800 hover:text-primary font-medium">
+                    contact@virtualofficenoida.in
                   </a>
                 </div>
               </div>

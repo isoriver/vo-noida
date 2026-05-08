@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
-export const alt = 'Virtual Office Bangalore — Premium Business Address'
+export const alt = 'Virtual Office Noida — Premium Business Address'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -21,10 +21,10 @@ export default async function Image() {
         }}
       >
         <div style={{ fontSize: 28, color: '#93c5fd', marginBottom: 16, letterSpacing: 2 }}>
-          VIRTUALOFFICEBANGALORE.IN
+          VIRTUALOFFICENOIDA.IN
         </div>
         <div style={{ fontSize: 58, fontWeight: 'bold', color: '#ffffff', textAlign: 'center', lineHeight: 1.2 }}>
-          Virtual Office in Bangalore
+          Virtual Office in Noida
         </div>
         <div style={{ fontSize: 26, color: '#bfdbfe', marginTop: 24, textAlign: 'center' }}>
           Premium Business Address · Starting ₹625/month

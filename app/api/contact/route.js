@@ -11,7 +11,7 @@ export async function POST(req) {
       from: process.env.RESEND_FROM_EMAIL,
       to: 'blankalivestream@gmail.com',
       reply_to: email,
-      subject: `New Lead | ${email} | Virtual Office Bangalore`,
+      subject: `New Lead | ${email} | Virtual Office Noida`,
       html: `
         <div style="font-family:Arial,sans-serif;max-width:500px;margin:0 auto;padding:24px;">
           <h2 style="color:#1d4ed8;margin:0 0 20px;">New Lead Received</h2>
@@ -42,7 +42,7 @@ export async function POST(req) {
     resend.emails.send({
       from: process.env.RESEND_FROM_EMAIL,
       to: email,
-      subject: 'We received your query — Virtual Office Bangalore',
+      subject: 'We received your query — Virtual Office Noida',
       html: `
         <!DOCTYPE html>
         <html>
@@ -55,7 +55,7 @@ export async function POST(req) {
                     <!-- Header -->
                     <tr>
                       <td style="background:#1d4ed8;padding:28px 32px;">
-                        <p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">🏢 Virtual Office Bangalore</p>
+                        <p style="margin:0;color:#ffffff;font-size:20px;font-weight:bold;">🏢 Virtual Office Noida</p>
                         <p style="margin:6px 0 0;color:#bfdbfe;font-size:13px;">India's #1 Virtual Office Platform</p>
                       </td>
                     </tr>
@@ -81,7 +81,7 @@ export async function POST(req) {
                             <td style="padding:8px 0;font-size:14px;color:#374151;">🏢 &nbsp;Company Registration Address</td>
                           </tr>
                           <tr>
-                            <td style="padding:8px 0;font-size:14px;color:#374151;">📍 &nbsp;Prime Bangalore Locations</td>
+                            <td style="padding:8px 0;font-size:14px;color:#374151;">📍 &nbsp;Prime Noida Locations</td>
                             <td style="padding:8px 0;font-size:14px;color:#374151;">💰 &nbsp;Save up to 80% vs Physical Office</td>
                           </tr>
                         </table>
@@ -117,8 +117,8 @@ export async function POST(req) {
                     <!-- Footer -->
                     <tr>
                       <td style="background:#f3f4f6;padding:20px 32px;text-align:center;">
-                        <p style="margin:0;font-size:12px;color:#9ca3af;">© 2026 Virtual Office Bangalore. All rights reserved.</p>
-                        <p style="margin:4px 0 0;font-size:12px;color:#9ca3af;">contact@virtualofficebangalore.in &nbsp;·&nbsp; 8882735038</p>
+                        <p style="margin:0;font-size:12px;color:#9ca3af;">© 2026 Virtual Office Noida. All rights reserved.</p>
+                        <p style="margin:4px 0 0;font-size:12px;color:#9ca3af;">contact@virtualofficenoida.in &nbsp;·&nbsp; 8882735038</p>
                       </td>
                     </tr>
 

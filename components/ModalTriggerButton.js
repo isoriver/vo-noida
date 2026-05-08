@@ -2,14 +2,16 @@
 import { useState } from 'react'
 import LeadFormModal from './LeadFormModal'
 
-export default function ModalTriggerButton({ children, className }) {
+export default function ModalTriggerButton({ children, className, as = 'button' }) {
   const [open, setOpen] = useState(false)
+
+  const Component = as
 
   return (
     <>
-      <button className={className} onClick={() => setOpen(true)}>
+      <Component className={className} onClick={() => setOpen(true)}>
         {children}
-      </button>
+      </Component>
       <LeadFormModal isOpen={open} onClose={() => setOpen(false)} />
     </>
   )

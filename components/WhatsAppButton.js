@@ -1,4 +1,22 @@
+'use client'
+import { useState, useEffect } from 'react'
+
 export default function WhatsAppButton() {
+  const [isVisible, setIsVisible] = useState(false)
+
+  useEffect(() => {
+    const checkScreenSize = () => {
+      setIsVisible(window.innerWidth >= 1024) // Hide on mobile (< lg breakpoint)
+    }
+
+    checkScreenSize()
+    window.addEventListener('resize', checkScreenSize)
+
+    return () => window.removeEventListener('resize', checkScreenSize)
+  }, [])
+
+  if (!isVisible) return null
+
   return (
     <a
       href="https://wa.me/919559556968?text=Hi"

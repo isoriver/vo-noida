@@ -2,6 +2,7 @@ import './globals.css'
 import { Inter } from 'next/font/google'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import TawkTo from '@/components/TawkTo'
+import MobileStickyBar from '@/components/MobileStickyBar'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -10,26 +11,26 @@ const inter = Inter({
 })
 
 export const metadata = {
-  title: 'Virtual Office Bangalore | Premium Business Address',
-  description: 'Virtual office in Bangalore for GST registration, company registration & mail handling. Prime locations starting ₹625/month.',
-  keywords: 'virtual office bangalore, virtual office space bangalore, GST registration bangalore, business address bangalore, coworking bangalore',
+  title: 'Virtual Office in Noida for GST & Company Registration | VirtualOfficeNoida.in',
+  description: 'Premium virtual office in Noida for GST registration, company registration & business address. Sector 62, 63, 18 locations. Starting ₹625/month.',
+  keywords: 'virtual office noida, virtual office space noida, GST registration noida, business address noida, coworking noida, company registration noida',
   openGraph: {
-    title: 'Virtual Office Bangalore | Premium Business Address',
-    description: 'Virtual office in Bangalore for GST registration, company registration & mail handling. Starting ₹625/month.',
+    title: 'Virtual Office in Noida for GST & Company Registration | VirtualOfficeNoida.in',
+    description: 'Premium virtual office in Noida for GST registration, company registration & business address. Starting ₹625/month.',
     type: 'website',
     locale: 'en_IN',
-    url: 'https://virtualofficebangalore.in',
-    siteName: 'VirtualOfficeBangalore',
-    images: [{ url: 'https://virtualofficebangalore.in/opengraph-image', width: 1200, height: 630, alt: 'Virtual Office Bangalore' }],
+    url: 'https://virtualofficenoida.in',
+    siteName: 'VirtualOfficeNoida',
+    images: [{ url: 'https://virtualofficenoida.in/opengraph-image', width: 1200, height: 630, alt: 'Virtual Office Noida - Premium Business Address' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Virtual Office Bangalore | Premium Business Address',
-    description: 'Virtual office in Bangalore for GST registration & mail handling. Starting ₹625/month.',
-    images: ['https://virtualofficebangalore.in/opengraph-image'],
+    title: 'Virtual Office in Noida for GST & Company Registration | VirtualOfficeNoida.in',
+    description: 'Premium virtual office in Noida for GST registration & business address. Starting ₹625/month.',
+    images: ['https://virtualofficenoida.in/opengraph-image'],
   },
   alternates: {
-    canonical: 'https://virtualofficebangalore.in',
+    canonical: 'https://virtualofficenoida.in',
   },
 }
 
@@ -43,18 +44,18 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              "name": "Virtual Office Bangalore",
-              "description": "Premium virtual office solutions in Bangalore",
-              "url": "https://virtualofficebangalore.in",
+              "name": "Virtual Office Noida",
+              "description": "Premium virtual office solutions in Noida",
+              "url": "https://virtualofficenoida.in",
               "telephone": "+918882735038",
-              "email": "contact@virtualofficebangalore.in",
+              "email": "contact@virtualofficenoida.in",
               "address": {
                 "@type": "PostalAddress",
-                "addressLocality": "Bangalore",
-                "addressRegion": "Karnataka",
+                "addressLocality": "Noida",
+                "addressRegion": "Uttar Pradesh",
                 "addressCountry": "IN"
               },
-              "image": "https://virtualofficebangalore.in/opengraph-image",
+              "image": "https://virtualofficenoida.in/opengraph-image",
               "priceRange": "₹625 - ₹899/month",
               "openingHours": "Mo-Sa 09:00-18:00",
               "contactPoint": {
@@ -71,6 +72,7 @@ export default function RootLayout({ children }) {
         {children}
         <WhatsAppButton />
         <TawkTo />
+        <MobileStickyBar />
       </body>
     </html>
   )

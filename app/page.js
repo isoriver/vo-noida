@@ -8,24 +8,24 @@ import TestimonialsGrid from '@/components/TestimonialsGrid'
 import { plans, officeCards, services, reviews } from '@/lib/data'
 
 export const metadata = {
-  title: 'Virtual Office in Bangalore | From ₹625/month',
-  description: 'Prestigious virtual office in Bangalore for GST registration, company registration & mail handling. MG Road, Koramangala, Whitefield. Starting ₹625/month.',
-  alternates: { canonical: 'https://virtualofficebangalore.in' },
+  title: 'Virtual Office in Noida for GST & Company Registration | From ₹625/month',
+  description: 'Prestigious virtual office in Noida for GST registration, company registration & mail handling. Sector 62, Sector 63, Sector 2. Starting ₹625/month.',
+  alternates: { canonical: 'https://virtualofficenoida.in' },
 }
 
 const locations = [
-  { name: 'Virtual Office in Electronic City', price: '₹1500' },
-  { name: 'Virtual Office in Marathahalli', price: '₹1500' },
-  { name: 'Virtual Office in Bellandur', price: '₹1500' },
-  { name: 'Virtual Office in MG Road Bangalore', price: '₹1500' },
-  { name: 'Virtual Office in Koramangala', price: '₹1000' },
-  { name: 'Virtual Office in Indiranagar', price: '₹1000' },
-  { name: 'Virtual Office in Whitefield', price: '₹1500' },
-  { name: 'Virtual Office in HSR Layout', price: '₹1000' },
+  { name: 'Virtual Office in Sector 62', price: '₹1500' },
+  { name: 'Virtual Office in Sector 63', price: '₹1500' },
+  { name: 'Virtual Office in Sector 2', price: '₹1500' },
+  { name: 'Virtual Office in Sector 18', price: '₹1500' },
+  { name: 'Virtual Office in Noida Extension', price: '₹1000' },
+  { name: 'Virtual Office in Electronic City Noida', price: '₹1000' },
+  { name: 'Virtual Office in Greater Noida', price: '₹1500' },
+  { name: 'Virtual Office in Sector 125', price: '₹1000' },
 ]
 
 const whyUs = [
-  { icon: '📍', title: 'Prestigious Locations', desc: 'Virtual office addresses in Bangalore\'s most sought-after areas — MG Road, Whitefield, Indiranagar, Koramangala and more.' },
+  { icon: '📍', title: 'Prestigious Locations', desc: 'Virtual office addresses in Noida\'s most sought-after areas — Sector 62, Sector 63, Sector 18, Noida Extension and more.' },
   { icon: '⚖️', title: 'Compliance for Legal & Tax', desc: 'Fully compliant for GST registration, company incorporation, and other regulatory requirements.' },
   { icon: '💰', title: 'Cost Efficiency', desc: 'Save up to 80% versus renting a traditional office while still enjoying premium amenities.' },
   { icon: '🤝', title: 'Meeting Spaces', desc: 'Host your clients and team in our well-equipped, on-demand meeting rooms.' },
@@ -36,16 +36,16 @@ const whyUs = [
 const whoCanBenefit = [
   { icon: '💼', title: 'Freelancers', desc: 'Boost your credibility and attract high-paying clients with a professional business address.' },
   { icon: '🚀', title: 'Startups', desc: 'Cut down on operational costs while focusing on growth and innovation.' },
-  { icon: '📈', title: 'SMEs', desc: 'Expand your footprint into Bangalore\'s competitive market without committing to physical office space.' },
+  { icon: '📈', title: 'SMEs', desc: 'Expand your footprint into Noida\'s competitive market without committing to physical office space.' },
   { icon: '🏢', title: 'Corporates', desc: 'Establish satellite offices to manage regional operations efficiently.' },
 ]
 
 const topLocationsList = [
-  { name: 'MG Road', desc: 'A hub for corporate offices and premium businesses.' },
-  { name: 'Indiranagar', desc: 'Known for its vibrant business and lifestyle environment.' },
-  { name: 'Koramangala', desc: 'The go-to location for startups and tech companies.' },
-  { name: 'Whitefield', desc: 'Perfect for IT and software firms, with top-tier infrastructure.' },
-  { name: 'Bellandur', desc: 'A booming commercial hub with easy connectivity.' },
+  { name: 'Sector 62', desc: 'A hub for corporate offices and premium businesses.' },
+  { name: 'Sector 63', desc: 'Known for its vibrant business and lifestyle environment.' },
+  { name: 'Sector 18', desc: 'The go-to location for startups and tech companies.' },
+  { name: 'Noida Extension', desc: 'Perfect for IT and software firms, with top-tier infrastructure.' },
+  { name: 'Sector 2', desc: 'A booming commercial hub with easy connectivity.' },
 ]
 
 const enterprises = [
@@ -58,7 +58,7 @@ const enterprises = [
 ]
 
 const ctaFeatures = [
-  'Prestigious locations across Bangalore',
+  'Prestigious locations across Noida',
   'Compliant for GST & company registration',
   'Save up to 80% versus traditional offices',
   'On-demand meeting rooms',
@@ -74,7 +74,7 @@ export default function Home() {
       <section className="hero-bg min-h-[420px] relative flex items-center">
         <Image
           src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1400&q=80"
-          alt="Premium virtual office space in Bangalore"
+          alt="Modern coworking space in Noida - Virtual office solutions for startups and businesses"
           fill
           priority
           className="object-cover"
@@ -85,10 +85,10 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div className="max-w-lg mx-auto lg:mx-0 w-full">
               <h1 className="text-4xl md:text-5xl font-extrabold text-white leading-tight mb-4">
-                Virtual Office in <span className="text-amber-400">Bangalore</span>
+                Virtual Office in <span className="text-amber-400">Noida</span>
               </h1>
               <p className="text-gray-200 text-lg mb-6 max-w-md">
-                Your one-stop destination for premium virtual office solutions in the heart of India's Silicon Valley. Whether you're a freelancer, a startup, or an established business, our virtual office in Bangalore helps you project a professional image without the hefty cost of traditional office spaces.
+                Your one-stop destination for premium virtual office solutions in the heart of India's NCR region. Whether you're a freelancer, a startup, or an established business, our virtual office in Noida helps you project a professional image without the hefty cost of traditional office spaces.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a href="tel:8882735038" className="flex items-center gap-2 bg-white text-gray-900 px-4 py-2.5 rounded-md text-sm font-semibold hover:bg-gray-100 transition-colors shadow-md">
@@ -116,7 +116,7 @@ export default function Home() {
             <div>
               <span className="bg-amber-100 text-amber-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">Top Locations</span>
               <h2 className="text-3xl font-bold text-gray-900 mt-3">
-                Top Virtual Office<br />Locations in Bangalore
+                Top Virtual Office<br />Locations in Noida
               </h2>
             </div>
             <p className="text-gray-600 max-w-sm md:text-right text-sm md:pt-10">
@@ -146,10 +146,10 @@ export default function Home() {
           <div className="text-center mb-12">
             <span className="bg-amber-100 text-amber-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">Why Us</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-3 mb-4">
-              Why Choose Our Virtual Office in Bangalore?
+              Why Choose Our Virtual Office in Noida?
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto text-sm">
-              Bangalore, India's technology and startup hub, is the perfect place to establish a professional presence. Renting a physical office in prime areas can be prohibitively expensive — our virtual office space in Bangalore gives you the benefits of a prestigious business address without the overhead.
+              Noida, India's premier business hub in the NCR region, is the perfect place to establish a professional presence. Renting a physical office in prime areas can be prohibitively expensive — our virtual office space in Noida gives you the benefits of a prestigious business address without the overhead.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -168,22 +168,22 @@ export default function Home() {
       <section className="py-14 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900">Top Virtual Offices in Bangalore</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Top Virtual Offices in Noida</h2>
             <p className="text-gray-500 mt-2">Premium addresses, hassle-free setup.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {officeCards.map((card, i) => (
-              <div key={i} className="border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow bg-white">
-                <Image src={card.img} alt={`Virtual office space at ${card.location}`} width={400} height={160} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="w-full h-40 object-cover" />
+              <ModalTriggerButton key={i} as="div" className="w-full text-left border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow bg-white cursor-pointer">
+                <Image src={card.img} alt={`Premium virtual office in ${card.location} - Professional business address in Noida`} width={400} height={160} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="w-full h-40 object-cover" />
                 <div className="p-4">
                   <h3 className="font-semibold text-gray-900 text-sm">{card.location}</h3>
-                  <p className="text-xs text-gray-500 mt-0.5">Bangalore</p>
+                  <p className="text-xs text-gray-500 mt-0.5">Noida</p>
                   <p className="text-primary font-bold text-lg mt-2">{card.price} <span className="text-xs font-normal text-gray-500">/ month</span></p>
-                  <ModalTriggerButton className="mt-3 w-full border border-gray-300 text-gray-700 py-2 rounded-md text-sm font-medium hover:bg-primary hover:text-white hover:border-primary transition-colors">
+                  <div className="mt-3 w-full border border-gray-300 text-gray-700 py-2 rounded-md text-sm font-medium hover:bg-primary hover:text-white hover:border-primary transition-colors text-center">
                     Get Quote
-                  </ModalTriggerButton>
+                  </div>
                 </div>
-              </div>
+              </ModalTriggerButton>
             ))}
           </div>
         </div>
@@ -193,7 +193,7 @@ export default function Home() {
       <section className="py-14 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900">Virtual Office Services in Bangalore</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Virtual Office Services in Noida</h2>
             <p className="text-gray-500 mt-2 max-w-lg mx-auto text-sm">Everything you need to run your business with a professional address — without the overhead.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -254,7 +254,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Who Can Benefit */}
           <div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Who Can Benefit from a Virtual Office in Bangalore?</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-2">Who Can Benefit from a Virtual Office in Noida?</h2>
             <p className="text-sm text-gray-600 mb-6">From solo professionals to large corporates, our virtual office plans flex around the way you actually work.</p>
             <div className="space-y-4">
               {whoCanBenefit.map((item, i) => (
@@ -271,8 +271,8 @@ export default function Home() {
 
           {/* Top Locations List */}
           <div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Top Locations for Virtual Offices in Bangalore</h2>
-            <p className="text-sm text-gray-600 mb-6">We offer virtual office addresses in the most prestigious and strategically located areas of Bangalore, ensuring your business is always at the center of action.</p>
+            <h2 className="text-2xl font-bold text-gray-900 mb-2">Top Locations for Virtual Offices in Noida</h2>
+            <p className="text-sm text-gray-600 mb-6">We offer virtual office addresses in the most prestigious and strategically located areas of Noida, ensuring your business is always at the center of action.</p>
             <div className="space-y-3">
               {topLocationsList.map((loc, i) => (
                 <div key={i} className="flex items-start gap-3">
@@ -291,10 +291,10 @@ export default function Home() {
       {/* Enterprises */}
       <section className="py-12 px-4 bg-gray-50 border-t border-gray-100">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-2xl font-bold text-center text-gray-900 mb-8">Enterprises using Virtual Office in Bangalore</h2>
+          <h2 className="text-2xl font-bold text-center text-gray-900 mb-8">Enterprises using Virtual Office in Noida</h2>
           <div className="flex flex-wrap items-center justify-center gap-10 md:gap-16">
             {enterprises.map((e, i) => (
-              <Image key={i} src={e.logo} alt={`${e.name} uses Virtual Office Bangalore`} width={120} height={36} className="h-[36px] w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all mix-blend-multiply" />
+              <Image key={i} src={e.logo} alt={`${e.name} uses Virtual Office Noida`} width={120} height={36} className="h-[36px] w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all mix-blend-multiply" />
             ))}
           </div>
         </div>
@@ -305,7 +305,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900">Client Success Stories</h2>
-            <p className="text-gray-500 mt-3 max-w-lg mx-auto">Trusted by 500+ businesses across Bangalore. Here's what our clients have to say.</p>
+            <p className="text-gray-500 mt-3 max-w-lg mx-auto">Trusted by 500+ businesses across Noida. Here's what our clients have to say.</p>
             <div className="mt-6 inline-flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
               ⭐ 4.9 / 5 average rating — 500+ reviews
             </div>
@@ -320,7 +320,7 @@ export default function Home() {
           <div className="max-w-lg mx-auto lg:mx-0 w-full">
             <h2 className="text-3xl font-bold text-white mb-3">Get Started Today!</h2>
             <p className="text-blue-100 text-sm mb-6 max-w-sm leading-relaxed">
-              At Virtual Office Bangalore, we're committed to helping businesses thrive with premium services and unmatched support. Establish a professional presence, simplify GST registration, or access top-notch meeting facilities.
+              At Virtual Office Noida, we're committed to helping businesses thrive with premium services and unmatched support. Establish a professional presence, simplify GST registration, or access top-notch meeting facilities.
             </p>
             <ModalTriggerButton className="bg-white text-primary px-5 py-2.5 rounded-md text-sm font-semibold hover:bg-gray-100 transition-colors">
               Enquiry Now!

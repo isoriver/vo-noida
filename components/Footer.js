@@ -9,10 +9,10 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-3">
               <span className="text-2xl">🏢</span>
-              <span className="font-bold text-white text-lg">virtualofficebangalore</span>
+              <span className="font-bold text-white text-lg">virtualofficenoida</span>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed">
-              India's #1 platform for finding and booking Virtual Offices, Co-working Spaces, and Private Offices in Bangalore.
+              India's #1 platform for finding and booking Virtual Offices, Co-working Spaces, and Private Offices in Noida.
             </p>
           </div>
 
@@ -26,8 +26,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:contact@virtualofficebangalore.in" className="hover:text-white flex items-center gap-2">
-                  ✉️ contact@virtualofficebangalore.in
+                <a href="mailto:contact@virtualofficenoida.in" className="hover:text-white flex items-center gap-2">
+                  ✉️ contact@virtualofficenoida.in
                 </a>
               </li>
             </ul>
@@ -47,7 +47,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 py-4 text-center text-sm text-gray-500">
-          © 2026 Virtual Office Bangalore. All rights reserved.
+          © 2026 Virtual Office Noida. All rights reserved.
         </div>
       </div>
     </footer>

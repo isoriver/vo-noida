@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 
-export default function LeadForm({ title = "Yes, I'm Interested!", subtitle = "In virtual office Bangalore" }) {
+export default function LeadForm({ title = "Yes, I'm Interested!", subtitle = "In virtual office Noida" }) {
   const [form, setForm] = useState({ name: '', email: '', phone: '', requirements: '' })
   const [submitted, setSubmitted] = useState(false)
   const [loading, setLoading] = useState(false)

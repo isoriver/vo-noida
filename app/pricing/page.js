@@ -6,20 +6,20 @@ import ModalTriggerButton from '@/components/ModalTriggerButton'
 import { plans, officeCards, services } from '@/lib/data'
 
 export const metadata = {
-  title: 'Virtual Office Pricing in Bangalore | From ₹625/month',
-  description: 'Affordable virtual office plans in Bangalore. Mailing Address ₹799/year, Business Registration & GST Registration ₹899/year. Get started today.',
-  alternates: { canonical: 'https://virtualofficebangalore.in/pricing' },
+  title: 'Virtual Office Pricing in Noida | GST Registration Plans From ₹625/month',
+  description: 'Affordable virtual office plans in Noida. Mailing Address ₹799/year, Business Registration & GST Registration ₹899/year. Get started today.',
+  alternates: { canonical: 'https://virtualofficenoida.in/pricing' },
   openGraph: {
-    title: 'Virtual Office Pricing in Bangalore | From ₹625/month',
-    description: 'Affordable virtual office plans in Bangalore from ₹625/month. GST registration, company registration & mail handling.',
-    url: 'https://virtualofficebangalore.in/pricing',
-    images: [{ url: 'https://virtualofficebangalore.in/opengraph-image', width: 1200, height: 630 }],
+    title: 'Virtual Office Pricing in Noida | GST Registration Plans From ₹625/month',
+    description: 'Affordable virtual office plans in Noida from ₹625/month. GST registration, company registration & mail handling.',
+    url: 'https://virtualofficenoida.in/pricing',
+    images: [{ url: 'https://virtualofficenoida.in/opengraph-image', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Virtual Office Pricing in Bangalore | From ₹625/month',
-    description: 'Affordable virtual office plans in Bangalore from ₹625/month.',
-    images: ['https://virtualofficebangalore.in/opengraph-image'],
+    title: 'Virtual Office Pricing in Noida | GST Registration Plans From ₹625/month',
+    description: 'Affordable virtual office plans in Noida from ₹625/month.',
+    images: ['https://virtualofficenoida.in/opengraph-image'],
   },
 }
 
@@ -73,7 +73,7 @@ export default function PricingPage() {
       <section className="py-14 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900">Virtual Office Services in Bangalore</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Virtual Office Services in Noida</h2>
             <p className="text-gray-500 mt-2 max-w-lg mx-auto text-sm">Everything you need to run your business with a professional address — without the overhead.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -92,22 +92,22 @@ export default function PricingPage() {
       <section className="py-14 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-gray-900">Top Virtual Offices in Bangalore</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Top Virtual Offices in Noida</h2>
             <p className="text-gray-500 mt-2">Premium addresses, hassle-free setup.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {officeCards.map((card, i) => (
-              <div key={i} className="border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
-                <Image src={card.img} alt={`Virtual office space at ${card.location}`} width={400} height={160} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="w-full h-40 object-cover" />
+              <ModalTriggerButton key={i} as="div" className="w-full text-left border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow cursor-pointer">
+                <Image src={card.img} alt={`Premium virtual office in ${card.location} - Professional business address in Noida`} width={400} height={160} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="w-full h-40 object-cover" />
                 <div className="p-4">
                   <h3 className="font-semibold text-gray-900 text-sm">{card.location}</h3>
-                  <p className="text-xs text-gray-500 mt-0.5">Bangalore</p>
+                  <p className="text-xs text-gray-500 mt-0.5">Noida</p>
                   <p className="text-primary font-bold text-lg mt-2">{card.price} <span className="text-xs font-normal text-gray-500">/ month</span></p>
-                  <ModalTriggerButton className="mt-3 w-full text-center border border-gray-300 text-gray-700 py-2 rounded-md text-sm font-medium hover:bg-primary hover:text-white hover:border-primary transition-colors">
+                  <div className="mt-3 w-full text-center border border-gray-300 text-gray-700 py-2 rounded-md text-sm font-medium hover:bg-primary hover:text-white hover:border-primary transition-colors">
                     Get Quote
-                  </ModalTriggerButton>
+                  </div>
                 </div>
-              </div>
+              </ModalTriggerButton>
             ))}
           </div>
         </div>
